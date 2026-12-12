@@ -1,0 +1,98 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  text-shadow: 4px 3px 9px rgba(0, 0, 0, 0.4);
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #ffffff;
+}
+
+/* --- Вертикальное меню (как у вас задумано) --- */
+#tab {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  background: #dddddd;
+  padding: 10px 0;
+}
+
+.string {
+  width: 97%;
+  height: 30px;
+  position: relative;
+  margin-left: auto;
+}
+
+.string hr {
+  position: absolute;
+  top: 50%;
+  right: 0;
+  width: 100%;
+  height: 1px;
+  background: #000000;
+  border: none;
+  margin: 0;
+  transform: translateY(-50%);
+}
+
+.string a {
+  color: #000;
+  text-decoration: none;
+}
+
+.note {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #dddddd;
+  padding-right: 4px;
+}
+
+/* --- Основная часть --- */
+#menu {
+  background: #eeeeee;
+  width: 100%;
+  font-style: italic;
+}
+
+h1 {
+  text-align: center;
+}
+
+/* ВАЖНО: вместо position: left/right — float */
+#sidebar {
+  float: left;
+  width: 30%;
+  min-height: 400px;
+  background: #000000;
+  overflow: hidden;
+}
+
+#sidebar img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+#content {
+  float: right;
+  width: 68%;
+  min-height: 400px;
+  background: #CCCCFF;
+  padding: 10px;
+}
+
+#clear {
+  clear: both;
+}
+
+#footer {
+  background: #99CCCC;
+  min-height: 80px;
+  width: 100%;
+  padding: 10px;
+}
